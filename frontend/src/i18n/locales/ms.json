@@ -1,0 +1,82 @@
+{
+  "app": { "name": "Pancing2U", "tagline": "Teman pancing masa nyata untuk kaki pancing Malaysia" },
+  "nav": { "dashboard": "Dashboard", "map": "Peta", "competitions": "Pertandingan", "addSpot": "Tambah Spot", "about": "Tentang", "fishDictionary": "Kamus Ikan" },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalSpots": "Spot Pancing",
+    "verifiedSpots": "Disahkan",
+    "competitions": "Pertandingan",
+    "activeAnglers": "Kaki Pancing Aktif",
+    "hotSpots": "Trending Spots Today",
+    "fishSpotted": "Ikan dijumpai",
+    "fishOverview": "Spesies Ikan",
+    "pancingScore": "Skor Pancing",
+    "noData": "Tiada data",
+    "viewMap": "Lihat Peta"
+  },
+  "map": {
+    "title": "Peta Spot Pancing",
+    "verified": "Disahkan",
+    "unverified": "Belum disahkan",
+    "fishingScore": "Skor Pancing",
+    "goodTimeToCast": "Masa sesuai memancing",
+    "moderate": "Sederhana",
+    "notRecommended": "Tidak disyorkan",
+    "bestTimeToday": "Masa terbaik hari ini",
+    "spotterCount": "{{count}} penjejak",
+    "anglersHere": "{{count}} kaki pancing di sini",
+    "imHere": "Saya di sini",
+    "weather": "Cuaca",
+    "temp": "Suhu",
+    "rain": "Hujan",
+    "wind": "Angin",
+    "tide": "Air pasang",
+    "searchPlaceholder": "Cari spot, jenis ikan...",
+    "nearMe": "Berhampiran saya",
+    "nearMeDesc": "Berdasarkan lokasi, cuaca & masa",
+    "goodTime": "Masa sesuai",
+    "fairWeather": "Cuaca sederhana",
+    "bestPick": "Pilihan terbaik"
+  },
+  "fish": {
+    "tilapia": "Tilapia", "patin": "Patin", "toman": "Toman", "haruan": "Haruan",
+    "keli": "Keli", "baung": "Baung", "kelah": "Kelah", "sebarau": "Sebarau",
+    "lampam": "Lampam", "sepat": "Sepat", "siakap": "Siakap", "gelama": "Gelama",
+    "bawal": "Bawal", "cencaru": "Cencaru", "kerapu": "Kerapu", "jenahak": "Jenahak",
+    "kembung": "Kembung", "tenggiri": "Tenggiri", "pari": "Pari", "ikan_merah": "Ikan Merah"
+  },
+  "spotTypes": { "sungai": "Sungai", "laut": "Laut", "kolam": "Kolam", "lombong": "Lombong", "jetty": "Jetty" },
+  "safety": {
+    "title": "Amaran keselamatan",
+    "strong_current": "Arus kuat",
+    "crocodile": "Amaran buaya",
+    "private": "Tanah persendirian",
+    "slippery_rocks": "Batu licin"
+  },
+  "roadAccess": {
+    "title": "Akses jalan",
+    "car": "Kereta biasa",
+    "4x4": "4x4 diperlukan",
+    "walk": "Berjalan kaki sahaja",
+    "boat": "Bot diperlukan"
+  },
+  "addSpot": {
+    "title": "Tambah Spot Pancing",
+    "lubukRegion": "Kawasan lubuk",
+    "radiusMode": "Bulatan (radius)",
+    "drawPolygon": "Lukis kawasan",
+    "points": "titik",
+    "clear": "Padam",
+    "fishTypes": "Jenis ikan",
+    "radius": "Zon (meter)",
+    "name": "Nama spot",
+    "namePlaceholder": "cth. Tasik Kenyir",
+    "type": "Jenis",
+    "description": "Keterangan",
+    "descriptionPlaceholder": "Terangkan spot ini...",
+    "pickLocation": "Pilih lokasi di peta",
+    "submit": "Hantar"
+  },
+  "competitions": { "title": "Pertandingan Pancing", "location": "Lokasi", "date": "Tarikh", "organizer": "Penganjur", "prize": "Hadiah" },
+  "about": { "title": "Tentang Pancing2U", "description": "Pancing2U ialah platform komuniti pancing untuk Malaysia." }
+}

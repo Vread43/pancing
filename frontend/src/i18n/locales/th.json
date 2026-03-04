@@ -1,0 +1,82 @@
+{
+  "app": {
+    "name": "Pancing2U",
+    "tagline": "เพื่อนตกปลาแบบเรียลไทม์สำหรับนักตกปลามาเลเซีย"
+  },
+  "nav": {
+    "dashboard": "แดชบอร์ด",
+    "map": "แผนที่",
+    "competitions": "การแข่งขัน",
+    "addSpot": "เพิ่มจุด",
+    "about": "เกี่ยวกับ"
+  },
+  "map": {
+    "title": "แผนที่จุดตกปลา",
+    "verified": "ยืนยันแล้ว",
+    "unverified": "ยังไม่ยืนยัน",
+    "spotterCount": "{{count}} ผู้ติดตาม",
+    "anglersHere": "{{count}} นักตกปลาอยู่ที่นี่",
+    "imHere": "ฉันอยู่ที่นี่",
+    "weather": "สภาพอากาศ",
+    "temp": "อุณหภูมิ",
+    "rain": "ฝน",
+    "wind": "ลม",
+    "tide": "น้ำขึ้น",
+    "searchPlaceholder": "ค้นหาจุด ชนิดปลา...",
+    "nearMe": "ใกล้ฉัน",
+    "nearMeDesc": "ตามตำแหน่ง สภาพอากาศ และเวลา",
+    "goodTime": "เวลาดี",
+    "fairWeather": "อากาศดี",
+    "bestPick": "ตัวเลือกที่ดีที่สุด"
+  },
+  "dashboard": {
+    "title": "แดชบอร์ด",
+    "totalSpots": "จุดตกปลา",
+    "verifiedSpots": "ยืนยันแล้ว",
+    "competitions": "การแข่งขัน",
+    "activeAnglers": "นักตกปลาอยู่",
+    "hotSpots": "จุดยอดนิยม",
+    "fishSpotted": "ปลาที่พบ",
+    "fishOverview": "ชนิดปลา",
+    "pancingScore": "คะแนนตกปลา",
+    "noData": "ไม่มีข้อมูล",
+    "viewMap": "ดูแผนที่"
+  },
+  "fish": {
+    "tilapia": "ปลานิล", "patin": "ปลาสวาย", "toman": "ปลาช่อน", "haruan": "ปลาช่อน",
+    "keli": "ปลาดุก", "baung": "ปลากด", "kelah": "ปลากระโห้", "sebarau": "ปลาตะเพียน",
+    "lampam": "ปลาตะเพียน", "sepat": "ปลาหมอ", "siakap": "ปลากะพง", "gelama": "ปลากล้วย",
+    "bawal": "ปลา pomfret", "cencaru": "ปลาทู", "kerapu": "ปลากระพง", "jenahak": "ปลากระพงทอง",
+    "kembung": "ปลาทู", "tenggiri": "ปลาอินทรี"
+  },
+  "spotTypes": {
+    "sungai": "แม่น้ำ",
+    "laut": "ทะเล",
+    "kolam": "บ่อ",
+    "lombong": "เหมือง",
+    "jetty": "ท่าเรือ"
+  },
+  "addSpot": {
+    "title": "เพิ่มจุดตกปลา",
+    "fishTypes": "ชนิดปลา",
+    "radius": "โซน (เมตร)",
+    "name": "ชื่อจุด",
+    "namePlaceholder": "เช่น ทะเลสาบเคนยิร์",
+    "type": "ประเภท",
+    "description": "คำอธิบาย",
+    "descriptionPlaceholder": "อธิบายจุดนี้...",
+    "pickLocation": "เลือกตำแหน่งบนแผนที่",
+    "submit": "ส่ง"
+  },
+  "competitions": {
+    "title": "การแข่งขันตกปลา",
+    "location": "สถานที่",
+    "date": "วันที่",
+    "organizer": "ผู้จัด",
+    "prize": "รางวัล"
+  },
+  "about": {
+    "title": "เกี่ยวกับ Pancing2U",
+    "description": "Pancing2U เป็นแพลตฟอร์มชุมชนตกปลาสำหรับมาเลเซีย ค้นหาจุดตกปลาที่ยืนยันแล้ว สภาพอากาศแบบเรียลไทม์ การแข่งขัน และการประสานงานกับนักตกปลาคนอื่น"
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6"/>
+      <stop offset="100%" style="stop-color:#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M16 4L6 10v12l10 6 10-6V10L16 4zm0 4l6 3.6v7.2L16 22l-6-3.2v-7.2L16 8z"/>
+</svg>

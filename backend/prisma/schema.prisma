@@ -1,0 +1,72 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Spot {
+  id                 String   @id @default(cuid())
+  name               String
+  lat                Float
+  lng                Float
+  radius             Int      @default(500) // meters - fallback for circle
+  regionBoundary     String?  // JSON [[lat,lng],[lat,lng],...] - lubuk polygon
+  type               String   // sungai | laut | kolam | lombong | jetty
+  description        String?
+  fishTypes          String?  // JSON array: ["tilapia","toman",...]
+  topSpecies         String?  // most caught here - single string
+  spotterCount       Int      @default(1)
+  verificationStatus String   @default("unverified")
+  safetyWarnings     String?  // JSON array: ["strong_current","crocodile","private","slippery_rocks"]
+  roadAccess         String?  // car | 4x4 | walk | boat
+  viewCount          Int      @default(0)
+  createdAt          DateTime @default(now())
+
+  spotReports SpotReport[]
+  presences   Presence[]
+}
+
+model SpotReport {
+  id        String   @id @default(cuid())
+  spotId    String?
+  lat       Float
+  lng       Float
+  spotName  String?
+  spotType  String?
+  createdAt DateTime @default(now())
+
+  spot Spot? @relation(fields: [spotId], references: [id], onDelete: SetNull)
+}
+
+model Competition {
+  id          String   @id @default(cuid())
+  name        String
+  lat         Float?
+  lng         Float?
+  location    String?
+  date        DateTime
+  description String?
+  organizer   String?
+  prize       String?
+  createdAt   DateTime @default(now())
+}
+
+model Presence {
+  id        String   @id @default(cuid())
+  spotId    String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  spot Spot @relation(fields: [spotId], references: [id], onDelete: Cascade)
+}
+
+model SpotChat {
+  id        String   @id @default(cuid())
+  spotId    String
+  author    String   @default("anonymous")
+  message   String
+  createdAt DateTime @default(now())
+}

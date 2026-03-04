@@ -1,0 +1,21 @@
+// Malaysian fish species - common names
+export const FISH_OPTIONS: { id: string; labelMs: string; labelEn: string }[] = [
+  { id: 'tilapia', labelMs: 'Tilapia', labelEn: 'Tilapia' },
+  { id: 'patin', labelMs: 'Patin', labelEn: 'Silver Catfish' },
+  { id: 'toman', labelMs: 'Toman', labelEn: 'Snakehead' },
+  { id: 'haruan', labelMs: 'Haruan', labelEn: 'Snakehead' },
+  { id: 'keli', labelMs: 'Keli', labelEn: 'Catfish' },
+  { id: 'baung', labelMs: 'Baung', labelEn: 'Mystus' },
+  { id: 'kelah', labelMs: 'Kelah', labelEn: 'Mahseer' },
+  { id: 'sebarau', labelMs: 'Sebarau', labelEn: 'Hampala Barb' },
+  { id: 'lampam', labelMs: 'Lampam', labelEn: 'Silver Barb' },
+  { id: 'sepat', labelMs: 'Sepat', labelEn: 'Gourami' },
+  { id: 'siakap', labelMs: 'Siakap', labelEn: 'Sea Bass' },
+  { id: 'gelama', labelMs: 'Gelama', labelEn: 'Croaker' },
+  { id: 'bawal', labelMs: 'Bawal', labelEn: 'Pomfret' },
+  { id: 'cencaru', labelMs: 'Cencaru', labelEn: 'Mackerel' },
+  { id: 'kerapu', labelMs: 'Kerapu', labelEn: 'Grouper' },
+  { id: 'jenahak', labelMs: 'Jenahak', labelEn: 'Golden Snapper' },
+  { id: 'kembung', labelMs: 'Kembung', labelEn: 'Mackerel' },
+  { id: 'tenggiri', labelMs: 'Tenggiri', labelEn: 'Spanish Mackerel' },
+];

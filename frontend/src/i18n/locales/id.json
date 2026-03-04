@@ -1,0 +1,82 @@
+{
+  "app": {
+    "name": "Pancing2U",
+    "tagline": "Teman memancing real-time untuk pemancing Malaysia"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "map": "Peta",
+    "competitions": "Kompetisi",
+    "addSpot": "Tambah Spot",
+    "about": "Tentang"
+  },
+  "map": {
+    "title": "Peta Spot Memancing",
+    "verified": "Terverifikasi",
+    "unverified": "Belum terverifikasi",
+    "spotterCount": "{{count}} penjejak",
+    "anglersHere": "{{count}} pemancing di sini",
+    "imHere": "Saya di sini",
+    "weather": "Cuaca",
+    "temp": "Suhu",
+    "rain": "Hujan",
+    "wind": "Angin",
+    "tide": "Pasang",
+    "searchPlaceholder": "Cari spot, jenis ikan...",
+    "nearMe": "Dekat saya",
+    "nearMeDesc": "Berdasarkan lokasi, cuaca & waktu",
+    "goodTime": "Waktu bagus",
+    "fairWeather": "Cuaca sedang",
+    "bestPick": "Pilihan terbaik"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalSpots": "Spot Memancing",
+    "verifiedSpots": "Terverifikasi",
+    "competitions": "Kompetisi",
+    "activeAnglers": "Pemancing Aktif",
+    "hotSpots": "Spot Populer",
+    "fishSpotted": "Ikan ditemukan",
+    "fishOverview": "Spesies Ikan",
+    "pancingScore": "Skor Pancing",
+    "noData": "Tidak ada data",
+    "viewMap": "Lihat Peta"
+  },
+  "fish": {
+    "tilapia": "Tilapia", "patin": "Patin", "toman": "Toman", "haruan": "Haruan",
+    "keli": "Lele", "baung": "Baung", "kelah": "Kelah", "sebarau": "Sebarau",
+    "lampam": "Lampam", "sepat": "Sepat", "siakap": "Kakap", "gelama": "Gelama",
+    "bawal": "Bawal", "cencaru": "Cencaru", "kerapu": "Kerapu", "jenahak": "Jenahak",
+    "kembung": "Kembung", "tenggiri": "Tenggiri"
+  },
+  "spotTypes": {
+    "sungai": "Sungai",
+    "laut": "Laut",
+    "kolam": "Kolam",
+    "lombong": "Tambang",
+    "jetty": "Dermaga"
+  },
+  "addSpot": {
+    "title": "Tambah Spot Memancing",
+    "fishTypes": "Jenis ikan",
+    "radius": "Zona (meter)",
+    "name": "Nama spot",
+    "namePlaceholder": "cth. Danau Toba",
+    "type": "Jenis",
+    "description": "Deskripsi",
+    "descriptionPlaceholder": "Jelaskan spot ini...",
+    "pickLocation": "Pilih lokasi di peta",
+    "submit": "Kirim"
+  },
+  "competitions": {
+    "title": "Kompetisi Memancing",
+    "location": "Lokasi",
+    "date": "Tanggal",
+    "organizer": "Penyelenggara",
+    "prize": "Hadiah"
+  },
+  "about": {
+    "title": "Tentang Pancing2U",
+    "description": "Pancing2U adalah platform komunitas memancing untuk Malaysia. Temukan spot memancing terverifikasi, cuaca real-time, kompetisi, dan koordinasi lepak dengan pemancing lain."
+  }
+}

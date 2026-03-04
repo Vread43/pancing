@@ -1,0 +1,88 @@
+{
+  "app": {
+    "name": "Pancing2U",
+    "tagline": "Real-time fishing companion for Malaysia anglers"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "map": "Map",
+    "competitions": "Competitions",
+    "fishDictionary": "Fish Dictionary",
+    "addSpot": "Add Spot",
+    "about": "About"
+  },
+  "map": {
+    "title": "Fishing Spots Map",
+    "verified": "Verified",
+    "unverified": "Unverified",
+    "spotterCount": "{{count}} spotters",
+    "anglersHere": "{{count}} anglers here",
+    "imHere": "I'm here",
+    "weather": "Weather",
+    "temp": "Temp",
+    "rain": "Rain",
+    "wind": "Wind",
+    "tide": "Tide",
+    "searchPlaceholder": "Search spot, fish type...",
+    "nearMe": "Near me",
+    "nearMeDesc": "By location, weather & time",
+    "goodTime": "Good time",
+    "fairWeather": "Fair weather",
+    "bestPick": "Best pick"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalSpots": "Fishing Spots",
+    "verifiedSpots": "Verified",
+    "competitions": "Competitions",
+    "activeAnglers": "Active Anglers",
+    "hotSpots": "Hot Spots",
+    "fishSpotted": "Fish spotted",
+    "fishOverview": "Fish Species",
+    "pancingScore": "Pancing Score",
+    "noData": "No data",
+    "viewMap": "View Map"
+  },
+  "fish": {
+    "tilapia": "Tilapia", "patin": "Silver Catfish", "toman": "Snakehead", "haruan": "Snakehead",
+    "keli": "Catfish", "baung": "Mystus", "kelah": "Mahseer", "sebarau": "Hampala Barb",
+    "lampam": "Silver Barb", "sepat": "Gourami", "siakap": "Sea Bass", "gelama": "Croaker",
+    "bawal": "Pomfret", "cencaru": "Mackerel", "kerapu": "Grouper", "jenahak": "Golden Snapper",
+    "kembung": "Mackerel", "tenggiri": "Spanish Mackerel"
+  },
+  "spotTypes": {
+    "sungai": "River",
+    "laut": "Sea",
+    "kolam": "Pond",
+    "lombong": "Quarry",
+    "jetty": "Jetty"
+  },
+  "addSpot": {
+    "title": "Add Fishing Spot",
+    "lubukRegion": "Lubuk region",
+    "radiusMode": "Circle (radius)",
+    "drawPolygon": "Draw region",
+    "points": "points",
+    "clear": "Clear",
+    "fishTypes": "Fish species",
+    "radius": "Zone (meters)",
+    "name": "Spot name",
+    "namePlaceholder": "e.g. Tasik Kenyir",
+    "type": "Type",
+    "description": "Description",
+    "descriptionPlaceholder": "Describe this spot...",
+    "pickLocation": "Pick location on map",
+    "submit": "Submit"
+  },
+  "competitions": {
+    "title": "Fishing Competitions",
+    "location": "Location",
+    "date": "Date",
+    "organizer": "Organizer",
+    "prize": "Prize"
+  },
+  "about": {
+    "title": "About Pancing2U",
+    "description": "Pancing2U is a fishing community platform for Malaysia. Find verified fishing spots, real-time weather, competitions, and lepak coordination with fellow anglers."
+  }
+}

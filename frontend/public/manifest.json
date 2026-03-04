@@ -1,0 +1,17 @@
+{
+  "name": "Pancing2U",
+  "short_name": "Pancing2U",
+  "description": "Teman pancing masa nyata untuk kaki pancing Malaysia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1D3A",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
